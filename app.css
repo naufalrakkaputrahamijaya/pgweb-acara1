@@ -1,0 +1,29 @@
+h1 {
+            color:brown;
+        }
+        h3 {
+            color: green;
+        }
+        #p1 {
+            text-align: justify;
+            text-indent: 20pt;
+            color: blue;
+        }
+        #p2 {
+            text-align: justify;
+            text-indent: 10pt;
+            color: blueviolet;
+        }
+        table{
+            font-family: Arial, sans-serif;
+            border-collapse: collapse;
+            width: 100%;
+        }
+        td, th {
+            border: 1px solid #dddddd;
+            text-align: left;
+            padding: 8px;
+        }
+        tr:nth-child(even) {
+            background-color: #dddddd;
+        }
